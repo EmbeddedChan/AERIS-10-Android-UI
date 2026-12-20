@@ -8,7 +8,9 @@ I don't have access to the AERIS-10 hardware, so I need help from the community 
 
 Last updated: 2026-07-23
 
-[Download EC-FusionKit-v1.13.8.apk](https://github.com/EmbeddedChan/otdr-sor-viewer/raw/main/apk/EC-FusionKit-v1.13.8.apk)
+This app has been integrated into EC-FusionKit.
+👉 **EC-FusionKit**  
+https://github.com/EmbeddedChan/otdr-sor-viewer
 
 The app is compatible with V7. The STM32 USB CDC interface has not been implemented yet.
 
